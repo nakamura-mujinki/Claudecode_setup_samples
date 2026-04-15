@@ -1,0 +1,24 @@
+# Local / per-machine
+.env.local
+.env.*.local
+
+# Claude Code local state (not to be shared)
+.claude/sessions/
+.claude/cache/
+.claude/file-history/
+.claude/plugins/
+.claude/projects/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Node
+node_modules/
+dist/
+build/
