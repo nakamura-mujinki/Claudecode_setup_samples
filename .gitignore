@@ -17,6 +17,7 @@ desktop.ini
 # Editor
 .vscode/
 .idea/
+*.code-workspace
 
 # Node
 node_modules/
